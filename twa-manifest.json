@@ -1,0 +1,20 @@
+{
+  "packageId": "com.ykim99281.herokeuki",
+  "host": "ykim99281-debug.github.io",
+  "name": "용사 키우기",
+  "launcherName": "용사 키우기",
+  "display": "standalone",
+  "orientation": "portrait",
+  "themeColor": "#241f45",
+  "navigationColor": "#12101f",
+  "backgroundColor": "#12101f",
+  "enableNotifications": false,
+  "startUrl": "/hero-idle/index.html",
+  "iconUrl": "https://ykim99281-debug.github.io/hero-idle/icon-512.png",
+  "maskableIconUrl": "https://ykim99281-debug.github.io/hero-idle/icon-maskable-512.png",
+  "webManifestUrl": "https://ykim99281-debug.github.io/hero-idle/manifest.webmanifest",
+  "fallbackType": "customtabs",
+  "appVersionName": "1.0.0",
+  "appVersionCode": 1,
+  "signingKey": { "path": "./android.keystore", "alias": "android" }
+}
