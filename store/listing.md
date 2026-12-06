@@ -59,4 +59,4 @@
 ## 올릴 이미지
 - 아이콘 512x512: ../icon-512.png
 - 피처 그래픽 1024x500: feature-graphic-1024x500.png
-- 휴대폰 스크린샷(1080x1920): screenshot-*.png
+- 휴대폰 스크린샷(1080x1920): screenshot-1~7 (이 폴더)
